@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MoodWaveees</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body class="bg-gradient-to-br from-pink-100 to-purple-200 min-h-screen flex flex-col items-center justify-center p-4">
+
+  <div class="text-center mb-8">
+    <h1 class="text-4xl font-bold text-purple-800">MoodWave 🌊</h1>
+    <p class="text-gray-600 mt-2">Your daily mood journal</p>
+  </div>
+
+  <div class="bg-white p-6 rounded-2xl shadow-lg w-full max-w-md" data-aos="fade-up">
+    <label for="mood" class="block mb-2 text-lg text-purple-700">How are you feeling today?</label>
+    <select id="mood" class="w-full mb-4 p-2 rounded border border-purple-300">
+      <option value="happy">😊 Happy</option>
+      <option value="sad">😢 Sad</option>
+      <option value="angry">😡 Angry</option>
+      <option value="excited">🤩 Excited</option>
+      <option value="tired">😴 Tired</option>
+    </select>
+
+    <textarea id="entry" rows="4" placeholder="Write your thoughts..." class="w-full p-2 border border-purple-300 rounded mb-4"></textarea>
+
+    <button onclick="saveMood()" class="w-full bg-purple-500 text-white py-2 rounded hover:bg-purple-600 transition">Save Entry</button>
+    <button onclick="clearEntries()" 
+  class="w-full bg-gradient-to-r from-pink-400 to-purple-500 text-white py-2 mt-2 rounded-xl shadow-md hover:from-pink-500 hover:to-purple-600 transform hover:scale-105 transition duration-300 ease-in-out">
+  💕 Clear All Entries
+</button>
+
+
+  </div>
+
+  <div id="quote" class="mt-6 text-center text-purple-800 font-semibold text-lg"></div>
+
+  <div id="entries" class="mt-8 w-full max-w-md"></div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  <script src="script.js"></script>
+</body>
+</html>
